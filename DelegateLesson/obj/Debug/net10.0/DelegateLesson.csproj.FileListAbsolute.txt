@@ -1,0 +1,14 @@
+C:\Users\nijat\source\repos\C#\DelegateLesson\DelegateLesson\bin\Debug\net10.0\DelegateLesson.exe
+C:\Users\nijat\source\repos\C#\DelegateLesson\DelegateLesson\bin\Debug\net10.0\DelegateLesson.deps.json
+C:\Users\nijat\source\repos\C#\DelegateLesson\DelegateLesson\bin\Debug\net10.0\DelegateLesson.runtimeconfig.json
+C:\Users\nijat\source\repos\C#\DelegateLesson\DelegateLesson\bin\Debug\net10.0\DelegateLesson.dll
+C:\Users\nijat\source\repos\C#\DelegateLesson\DelegateLesson\bin\Debug\net10.0\DelegateLesson.pdb
+C:\Users\nijat\source\repos\C#\DelegateLesson\DelegateLesson\obj\Debug\net10.0\DelegateLesson.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nijat\source\repos\C#\DelegateLesson\DelegateLesson\obj\Debug\net10.0\DelegateLesson.AssemblyInfoInputs.cache
+C:\Users\nijat\source\repos\C#\DelegateLesson\DelegateLesson\obj\Debug\net10.0\DelegateLesson.AssemblyInfo.cs
+C:\Users\nijat\source\repos\C#\DelegateLesson\DelegateLesson\obj\Debug\net10.0\DelegateLesson.csproj.CoreCompileInputs.cache
+C:\Users\nijat\source\repos\C#\DelegateLesson\DelegateLesson\obj\Debug\net10.0\DelegateLesson.dll
+C:\Users\nijat\source\repos\C#\DelegateLesson\DelegateLesson\obj\Debug\net10.0\refint\DelegateLesson.dll
+C:\Users\nijat\source\repos\C#\DelegateLesson\DelegateLesson\obj\Debug\net10.0\DelegateLesson.pdb
+C:\Users\nijat\source\repos\C#\DelegateLesson\DelegateLesson\obj\Debug\net10.0\DelegateLesson.genruntimeconfig.cache
+C:\Users\nijat\source\repos\C#\DelegateLesson\DelegateLesson\obj\Debug\net10.0\ref\DelegateLesson.dll
