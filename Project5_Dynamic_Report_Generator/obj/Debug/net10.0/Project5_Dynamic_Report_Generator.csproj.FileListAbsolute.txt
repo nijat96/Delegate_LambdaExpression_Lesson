@@ -1,0 +1,15 @@
+C:\Users\nijat\source\repos\C#\DelegateLesson\Project5_Dynamic_Report_Generator\bin\Debug\net10.0\Project5_Dynamic_Report_Generator.exe
+C:\Users\nijat\source\repos\C#\DelegateLesson\Project5_Dynamic_Report_Generator\bin\Debug\net10.0\Project5_Dynamic_Report_Generator.deps.json
+C:\Users\nijat\source\repos\C#\DelegateLesson\Project5_Dynamic_Report_Generator\bin\Debug\net10.0\Project5_Dynamic_Report_Generator.runtimeconfig.json
+C:\Users\nijat\source\repos\C#\DelegateLesson\Project5_Dynamic_Report_Generator\bin\Debug\net10.0\Project5_Dynamic_Report_Generator.dll
+C:\Users\nijat\source\repos\C#\DelegateLesson\Project5_Dynamic_Report_Generator\bin\Debug\net10.0\Project5_Dynamic_Report_Generator.pdb
+C:\Users\nijat\source\repos\C#\DelegateLesson\Project5_Dynamic_Report_Generator\obj\Debug\net10.0\Project5_Dynamic_Report_Generator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nijat\source\repos\C#\DelegateLesson\Project5_Dynamic_Report_Generator\obj\Debug\net10.0\Project5_Dynamic_Report_Generator.AssemblyInfoInputs.cache
+C:\Users\nijat\source\repos\C#\DelegateLesson\Project5_Dynamic_Report_Generator\obj\Debug\net10.0\Project5_Dynamic_Report_Generator.AssemblyInfo.cs
+C:\Users\nijat\source\repos\C#\DelegateLesson\Project5_Dynamic_Report_Generator\obj\Debug\net10.0\Project5_Dynamic_Report_Generator.csproj.CoreCompileInputs.cache
+C:\Users\nijat\source\repos\C#\DelegateLesson\Project5_Dynamic_Report_Generator\obj\Debug\net10.0\Project5_Dynamic_Report_Generator.sourcelink.json
+C:\Users\nijat\source\repos\C#\DelegateLesson\Project5_Dynamic_Report_Generator\obj\Debug\net10.0\Project5_Dynamic_Report_Generator.dll
+C:\Users\nijat\source\repos\C#\DelegateLesson\Project5_Dynamic_Report_Generator\obj\Debug\net10.0\refint\Project5_Dynamic_Report_Generator.dll
+C:\Users\nijat\source\repos\C#\DelegateLesson\Project5_Dynamic_Report_Generator\obj\Debug\net10.0\Project5_Dynamic_Report_Generator.pdb
+C:\Users\nijat\source\repos\C#\DelegateLesson\Project5_Dynamic_Report_Generator\obj\Debug\net10.0\Project5_Dynamic_Report_Generator.genruntimeconfig.cache
+C:\Users\nijat\source\repos\C#\DelegateLesson\Project5_Dynamic_Report_Generator\obj\Debug\net10.0\ref\Project5_Dynamic_Report_Generator.dll
